@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cricket Academy | Kaushal Mhatre</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>Kaushal Mhatre Cricket Academy</h1>
+      <p>Learn. Train. Excel.</p>
+    </div>
+  </header>
+
+  <nav class="navbar container">
+    <a href="#about">About</a>
+    <a href="#coaching">Coaching</a>
+    <a href="#classes">Classes</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main class="container">
+    <section id="about" class="section">
+      <h2>About Us</h2>
+      <p>Welcome to Kaushal Mhatre Cricket Academy where passion meets performance. We believe in developing both the skill and the character of every player.</p>
+    </section>
+
+    <section id="coaching" class="section">
+      <h2>Coaching Programs</h2>
+      <ul>
+        <li>Batting Skills</li>
+        <li>Bowling Techniques</li>
+        <li>Fielding &amp; Wicket Keeping</li>
+        <li>Fitness & Strength Training</li>
+      </ul>
+    </section>
+
+    <section id="classes" class="section">
+      <h2>Classes</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Beginners Class</h3>
+          <p>For those just starting out. Learn basics of batting, bowling, and fielding.</p>
+        </div>
+        <div class="card">
+          <h3>Intermediate Class</h3>
+          <p>For players with some experience. Focus on refining technique and improving performance.</p>
+        </div>
+        <div class="card">
+          <h3>Advanced Class</h3>
+          <p>For advanced players. Competitive training, match practice, and advanced strategy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact Us</h2>
+      <p>Name: <strong>Kaushal Mhatre</strong></p>
+      <p>Phone: <strong>9854632548</strong></p>
+      <p>Email: <strong>your.email@example.com</strong></p>
+      <p>Address: <strong>123 Cricket Ground Road, Your City</strong></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Kaushal Mhatre Cricket Academy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
